@@ -36,7 +36,7 @@ Features:
 - Online Ordering Links
 - Google Maps
 
-Based on my my feedback, I added more text and image sizes, changed the heading font, and added more pictures, improved the About page, and included more information in the footer.
+Based on my feedback, I added more text and image sizes, changed the heading font, and added more pictures, improved the About page, and included more information in the footer.
 
 ## Screenshots
 
