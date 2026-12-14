@@ -253,7 +253,7 @@ section[aria-labelledby="special-heading"] li {
   background: var(--cream);
   padding: 24px;
   border-radius: 20px;
-  border-top: 6px solid var)--pink);
+  border-top: 6px solid var(--pink);
 }
 
 section[aria-labelledby="special-heading"] strong {
@@ -302,7 +302,7 @@ main:has(.menu-gallery) h1::after {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 16px;
-  margin-bottom: 32;
+  margin-bottom: 32px;
 } 
 
 .menu-gallery img {
@@ -421,10 +421,10 @@ section[aria-labelledby="featured-heading"] article {
   border-top: 6px solid var(--pink);
   border-radius: 20px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
-  transition: transform o.3s ease, box-shadow 0.3s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-@media (hover: hover) and (prefers-reduced-motion: no-preferences) {
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
   section[aria-labelledby="featured-heading"] article:hover {
     transform: translateY(-6px);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
