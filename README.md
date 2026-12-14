@@ -6,10 +6,10 @@ For my web design project, I'm planning a colorful website with the key parts: H
 The goal is to make it easy for customers to browse the treats and find the exact treats they want.
 
 ## Part 2 Progress
-This was actually a lot more confusing to me than the other ones, but I created 4 HTML pages with navigation I think with 12 menu items, and I put an ordering link. 
+This was actually a lot more confusing to me than the other ones, but I created 4 HTML pages with navigation, 12 menu items, and an online ordering link. 
 
 ## Part 3 Progress
-I added responsive CSS using the planned color palette from Pinterest. I added JavaScript mobile menu that opens and closes on all four pages. I made sure to test all the layouts (Mobile, tablet, desktop).
+I added responsive CSS using my planned color palette and created a JavaScript hamburger menu that opens and closes on all four pages. I made sure to test all the layouts (Mobile, tablet, desktop).
 
 ## Final Progress
 
