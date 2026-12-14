@@ -33,3 +33,15 @@ Features:
 - Google Maps
 
 Based on my my feedback, I added more text and image sizes, changed the heading font, and added more pictures, improved the About page, and included more information in the footer.
+
+### Homepage
+
+![Homepage](images/homepage.png)
+
+### Menu Page
+
+![Menu Page](images/menu.png)
+
+### About Page
+
+![About Page](images/about.png)
