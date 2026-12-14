@@ -34,14 +34,16 @@ Features:
 
 Based on my my feedback, I added more text and image sizes, changed the heading font, and added more pictures, improved the About page, and included more information in the footer.
 
+## Screenshots
+
 ### Homepage
 
-![Homepage](images/homepage.png)
+![Homepage](homepage.png)
 
 ### Menu Page
 
-![Menu Page](images/menu.png)
+![Menu Page](menu.png)
 
 ### About Page
 
-![About Page](images/about.png)
+![About Page](about.png)
