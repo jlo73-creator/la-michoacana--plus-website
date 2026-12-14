@@ -188,6 +188,14 @@ section[aria-labelledby="welcome-heading"] h1 {
   color: var(--plum);
 }
 
+#welcome-heading span {
+  color: #990742;
+  display: inline-block;
+  border-bottom: 5px solid #990742;
+  border-radius: 0 0 40% 20%;
+  padding-bottom: 4px;
+}
+
 .hero-buttons {
   display: flex;
   gap: 16px;
