@@ -10,3 +10,26 @@ This was actually alot more confusing to me then the other ones, but I created 4
 
 ## Part 3 Progress
 I added responsive CSS using the planned color palate from Pinterest. I added JavaScript mobile menu that opens and closes on all four pages. I made sure to test al the layouts (Mobile, tablet, desktop).
+
+## Final Progress
+
+Jaqueline Mojica
+December 2026
+
+For my final project, I created a website for La Michoacana Plus, a Mexican dessert shop Tulare, California. I wanted to create a fun and colorful website where customers can explore the menu, learn about the shop, and find its location.
+
+What was used:
+- HTML
+- CSS
+- JavaScript
+- GitHub Pages
+
+Features:
+- Home, About, Menu, and Contact pages
+- Mobile-friendly design
+- Hamburger menu
+- Photo Gallery
+- Online Ordering Links
+- Google Maps
+
+Based on my my feedback, I added more text and image sizes, changed the heading font, and added more pictures, improved the About page, and included more information in the footer.
