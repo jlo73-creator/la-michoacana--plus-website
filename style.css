@@ -179,7 +179,7 @@ article img {
 }
 
 /* Homepage welcome area */
-section[aria-labelledby="welcome-heading"] {
+section[aria-labelledby="welcome-heading"] h1 {
   background: var(--mango);
   border-color: var(--mango);
 }
@@ -187,6 +187,24 @@ section[aria-labelledby="welcome-heading"] {
 section[aria-labelledby="welcome-heading"] h1 {
   color: var(--plum);
 }
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+
+.hero-buttons a[href*="order.online"] {
+  background: transparent;
+  border: 3px solid var(--plum);
+  color: var(--plum);
+}
+
+.hero-buttons a[href*="order.online"]:hover {
+  background: var(--plum);
+  color: var(--white);
+} 
 
 /* Menu and featured item cards */
 section:has(> article) {
