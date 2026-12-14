@@ -179,7 +179,7 @@ article img {
 }
 
 /* Homepage welcome area */
-section[aria-labelledby="welcome-heading"] h1 {
+section[aria-labelledby="welcome-heading"] {
   background: var(--mango);
   border-color: var(--mango);
 }
