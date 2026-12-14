@@ -214,6 +214,45 @@ section[aria-labelledby="welcome-heading"] h1 {
   color: var(--white);
 } 
 
+/* Menu page heading */
+main:has(.menu-gallery) h1 {
+  text-align: center;
+  font-size: 3.5rem;
+  color: var(--plum);
+}
+
+main:has(.menu-gallery) h1::after {
+  content: "";
+  display: block;
+  width: 50%;
+  height: 12px;
+  margin: 10px auto;
+  border-top: 6px solid var(--pink);
+  border-radius: 50%;
+}
+
+/* Menu photo gallery */
+.menu-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32;
+} 
+
+.menu-gallery img {
+  width: 100%;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  border-radius: 20px;
+  margin: 0;
+} 
+
+@media (max-width: 767px) {
+  .menu-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 /* Menu and featured item cards */
 section:has(> article) {
   display: grid;
